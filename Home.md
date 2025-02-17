@@ -59,32 +59,72 @@ The results obtained for step 1 of this lab are shown in the table below.
    
 2. The results obtained for step 2 of this lab are shown in the table below.
 
-**Table 2-Test Point Voltages**
+**Table 2-Measurements when LED Circuit is Connected to Switch**
 |Test Point|Voltage (Switch On) (V)|Voltage (Switch Off) (V)|
 |----------|----------|----------|
 |T2|1.936|5|
 |T3|0.041|3.66|
 |T1|5|5|
-
-
-3. The results obtained for step 3 of this lab are shown in the table below.
-
-**Table 2-Test Point Voltages**
-|Component|Voltage Across (Switch On) (V)|Voltage Across (Switch Off) (V)|
-|----------|----------|----------|
+|**Component**|**Voltage Across (Switch On) (V)**|**Voltage Across (Switch Off) (V)**|
 |R1|3.08|0|
 |LED1|1.924|0.034|
 |S1|0.015|0|
+|**Component**|**Current Through (Switch On) (mA)**|**Current Through (Switch Off) (mA)**|
+|LED1|11.27|0|
+
+3. The results obtained for step 3 of this lab are shown in the table below.
+
+**Table 3-Measurements when LED Circuit is Connected Through Transistor**
+|Test Point|Voltage (Switch On) (V)|Voltage (Switch Off) (V)|
+|----------|----------|----------|
+|T2|2.23|5|
+|T3 (VCE)|0.12|3.67|
+|T5 (VBE)|0.698|0|
+|T6|5|0|
+|**Component**|**Voltage Across (Switch On) (V)**|**Voltage Across (Switch Off) (V)**|
+|R1|2.973|0|
+|LED1|1.911|0.038|
+|R2|4.296|0|
+|S1|4.52|0|
+|**Component**|**Current Through (Switch On) (mA)**|**Current Through (Switch Off) (mA)**|
+|LED1 (IC)|11.23|0.01|
+|R2 (IB)|4.38|0.01|
 
 4. The results obtained for step 4 of this lab are shown in the table below.
 
-**Table 4-Voltages Connected to Power Supply**
-|Method of Measurement|Measured Amplitude (V)|Measured Frequency (kHz)|
-|----------|----------|----------|
-|Counting Squares|6.25|2.1|
-|Moveable Cursors|6.56|2.27|
-|Measurement Features|6.5|2.26|
-|Fluke DMM|4.38|2.26|
+**Table 4-Measurements when Controlling LED Circuit with Transistor**
+|Test Point|Voltage (Dim LED) (V)|Voltage (Midpoint 1) (V)|Voltage (Midpoint 2) (V)|Voltage (Bright LED) (V)|
+|----------|----------|----------|----------|----------|
+|T2|4.773|1.974|2.005|2.185|
+|T3 (VCE)|3.1|0.046|0.176|0.19|
+|T5 (VBE)|0|0.66|0.683|0.7|
+|T6|0.55|1.879|3.405|5|
+|**Component**|**Voltage Across (Dim LED) (V)**|**Voltage Across (Midpoint 1) (V)**|**Voltage Across (Midpoint 2) (V)**|**Voltage Across (Bright LED) (V)**|
+|R1|0.106|1.672|2.87|3|
+|LED1|1.637|1.84|1.91|1.917|
+|R2|0.005|0.056|0.545|2.297|
+|**Component**|**Current Through (Dim LED) (mA)**|**Current Through (Midpoint 1) (mA)**|**Current Through (Midpoint 2) (mA)**|**Current Through (Bright LED) (mA)**|
+|LED1 (IC)|0.79|5.26|6.25|10.4|
+|R2 (IB)|0.13|2.13|3.8|4.33|
+|Gain (IC/IB)|6.08|2.47|1.645|2.402|
+
+5. The results obtained for step 5 of this lab are shown in the table below.
+
+**Table 5-Measurements when Controlling Motor with Transistor**
+|Test Point|Voltage (Slow Motor) (V)|Voltage (Midpoint 1) (V)|Voltage (Midpoint 2) (V)|Voltage (Fast Motor) (V)|
+|----------|----------|----------|----------|----------|
+|T2|4.86|4.82|4.78|4.76|
+|T3 (VCE)|3.83|2.54|1.75|0.274|
+|T5 (VBE)|0.662|0.666|0.713|0.724|
+|T6|1.086|1.93|3.93|4.97|
+|**Component**|**Voltage Across (Slow Motor) (V)**|**Voltage Across (Midpoint 1) (V)**|**Voltage Across (Midpoint 2) (V)**|**Voltage Across (Fast Motor) (V)**|
+|R1|0.109|0.175|0.175|0.18|
+|M1|1.43|4.35|4.4|4.5|
+|R2|0.36|1.59|2.43|3.24|
+|**Component**|**Current Through (Slow Motor) (mA)**|**Current Through (Midpoint 1) (mA)**|**Current Through (Midpoint 2) (mA)**|**Current Through (Fast Motor) (mA)**|
+|LED1 (IC)|63.9|76.9|79.2|83.6|
+|R2 (IB)|0.32|1.84|3.2|4.35|
+|Gain (IC/IB)|199.69|41.52|24.75|19.22|
 
 # Discussion
 We were able to determine that all resistors fell within the tolerance as shown in Table 1. We initially found that Resistor 1 did not fall within the tolerance due to the resistance in the cables of the DMM. However, after finding the resistance in the cables by connecting the leads of the DMM, we found that Resistor 1 fell within the tolerance. We also found that the electrolytic capacitor was unable to be measured using the DMM. We estimated it to be 1*10^-4 F, however, the DMM displayed an "Out of Range" message. We were able to determine that the meter on the D.C. Power Supply was approximately the same value that was measured by the DMM as shown in Table 3. However, we attributed this almost negligible difference to resistances in the cables of the DMM. The function generator was set to produce a 2kHz sine wave and was observed via oscilloscope. The amplitude and frequency of the sine wave were measure 4 ways, as outlined in Test Procedures. We found that the frequency measurement was relatively consistent (approximately 2.2 kHz). Methods 1-3 of measuring the amplitude of the sine wave were similar, but method 4 resulted in a slightly different value. The DMM uses RMS or root mean square to calculate amplitude. This means that the measured amplitude was divided by the square root of two, which resulted in a slightly lower value of 4.38V.
