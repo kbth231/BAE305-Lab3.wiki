@@ -7,35 +7,28 @@ February 17, 2025
 # Summary
 The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. At the end of this lab, we successfully operated different electronics and recorded data for various components.
 
-# Materials
-*  4 Resistors of different values
-*  1 10k Resistor
-*  4 Capacitors (any value, at least one electrolytic)
-
+# Materials DONE
+*  A Digital Multimeter
+* A DC Power Supply
+* An LED 
+* A Sliding Switch
+* An electric motor 
+* A NTE 125 diode
+* A 1 kΩ trimmer potentiometer
+* A TIP31C transistor
 
 # Assembly Procedures
+**Part 1-LED Driving Circuits**
+1. Measure the values of the resistors being used in your circuits. Record in a table (Table 1).
+2. Build the circuit shown in Figure 3. Measure the voltages at each test point. Record the results in a table (Table 2). Use the measured voltages and resistances to calculate the currents through R1 using Ohm's Law.  
+   a. Do not use the voltage drop across the LED in Ohm's Law. Use the measured voltage and the measured resistance.
+   b. Measure the voltages at each point with respect to ground (T4). Attach the black multimeter probe at a point closest to the switch terminal to ensure that you do not include any small voltage drops.
+   c. T1 should be 5V, but will deviate slightly due to small voltage drops. Make sure to measure as close to the resistor terminal as possible and record the value for use in calculations.
+3. Build the circuit shown in Figure 4 and measure the voltages at each test point. Connect point T7 to the 5VDC output and T1 to the main output. Record results in a table (Table 3). Use the voltage values to calculate the currents through the various resistors.
+   a. Do not use the voltage drop across the LED or the transistor in Ohm's Law. You must use a component with a known resistance to calculate current.
+   b. Measure the voltages at each test point with respect to ground (T4).
+   c. T1 and T7 should be 5V but will likely deviate slightly due to small voltage drops.
 
-1. We verified the resistance of the four given resistors
-- Turn on the Fluke DMM
-- Connect the positive and common leads to each side of the resistor
-- Read and record the value displayed in Ohms
-
-2. We set the Fluke DMM to read capacitance (F) and repeated step 1
-
-3. We compared the voltage on the DMM to the voltage on the Power Supply
-- Plug in and turn on the DC Power Supply
-- Set the main output current to the minimum
-- Set the voltage to +1.5V, then +7.0V, and then +12.0V
-- Set the front dial to read DC voltage
-- Measure each set of the voltages using the DMM (see image below)
- ![](https://media-hosting.imagekit.io//884af86395f546c8/IMG_5534.jpg?Expires=1833245721&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XJbngwOE71kg3oJ34onGq5LDoxu~0J5GUpjcj0vnxj-vhe6XkyJx8nnBsrppF0MkJImGDdJEjQk8pjA53J-gvBqHY6yOvtJnb2HujUUoEDa-zuiAxJVdtoytB8SsRD1SRtgbwwMjOEpyY5yeWknYqtzBqeQZOXQZhPSKaOclOY5jtEU95f7ejhyhmkyYx6HeD4I6IqQQhshjTDNEE2K6WdGOHy-MzUKHp61sv-ymi5wzw8v09fTOxlxyxAVtDl0j-cO-4n4TfERdWk7RADIcp-P2qc2QM3iIIleSUlngMzYnczy4eMpTRIxdqbICMfq8sc7BVssHOe~4kqn4g4~4SA__)
-- Measure the value of the 3.3V/5.0V and 12V outputs and record
-
-4. Observe the signal on the oscilloscope
-- Connect a 10 k&Omega; resistor to the Function Generator
-- Set the Function Generator to produce a 2kHz sine wave with maximum amplitude (see image below)
-![](https://media-hosting.imagekit.io//026a0ffcc01a4a6f/IMG_5538.jpg?Expires=1833248909&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=2m3s4oFSyXWc~-FbbUQGCLlg34SO-JQtlqwot4o2t2F--E-4YgsxdjDxqeOuKsls4DdYfdtR8tMg4VPkqaKTPUAP3yFahxkSuI2SYyR0CiNjyl~Lk8TZvh57~103IST1gsw3BLuNCrrUxrP2kQl~1nfEoQ0iAloua5dOuOxE4NuujxdNVvR0o8YUihpexqzDXCPayVSNwv~icdGYEvvYgUpgGVmVyqCF8YYQOlKNDZS3-uU0rljB9vWhndcG4sAwbJ8v2f0OLsv6pVYi45n12nS-3KygbXEH6LGOQNusp87OOz1-gyOIctuYstVSGtDjX1F9XUMfCXJCAQGVmuaMXg__)
-- Measure the amplitude and frequency of the wave using 4 different methods: Counting squares on the O-Scope, Using the moveable cursors on the O-Scope, Using the measurement feature on the O-Scope, and using the Fluke DMM.
 
 # Test Equipment
 1. Digital Multimeter
