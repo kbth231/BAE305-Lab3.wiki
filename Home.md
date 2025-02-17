@@ -47,35 +47,34 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 3. Using the measurement features of the oscilloscope.
 4. Using the DMM.
 
-# Test Results
+# Test Results DONE
 The results obtained for step 1 of this lab are shown in the table below.
 
 **Table 1-Resistor Values Table**
-|Color Code|Expected Value (&Omega;)|Maximum Value (&Omega;)|Minimum Value (&Omega;)|Measured Value (&Omega;)|
-|----------|----------|----------|----------|----------|
-|Red-Red-Gold-Gold|2.2+/-5%|2.31|2.09|2.2|
-|Brown-Black-Brown-Gold|100+/-5%|105|95|99|
-|Red-Red-Orange-Gold|3.3k+/-5%|3.465k|3.135k|3.3k|
-|Red-Red-Green-Gold|2.2x10^6+/-5%|2.31x10^6|2.09x10^6|2.22x10^6|
+|Expected Value (&Omega;)|Measured Value (&Omega;)|
+|----------|----------|
+|270|269.7|
+|1,000|984|
+|2.2|2.3|
    
 2. The results obtained for step 2 of this lab are shown in the table below.
 
-**Table 2-Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
+**Table 2-Test Point Voltages**
+|Test Point|Voltage (Switch On) (V)|Voltage (Switch Off) (V)|
 |----------|----------|----------|
-|100|x|No|
-|0.001|0.0041|Yes|
-|2.2x10^-5|4.1x10^-4|No|
-|1|1.25|Yes|
+|T2|1.936|5|
+|T3|0.041|3.66|
+|T1|5|5|
+
 
 3. The results obtained for step 3 of this lab are shown in the table below.
 
-**Table 3-Voltages Connected to Power Supply**
-|Expected Value (V)|Measured Value (V)|3.3/5V Output (V)|12V Output (V)|
-|----------|----------|----------|----------|
-|+1.5|1.503|5.18|11.99|
-|+7|7.0|5.18|11.99|
-|+12|12.0|5.18|11.99|
+**Table 2-Test Point Voltages**
+|Component|Voltage Across (Switch On) (V)|Voltage Across (Switch Off) (V)|
+|----------|----------|----------|
+|R1|3.08|0|
+|LED1|1.924|0.034|
+|S1|0.015|0|
 
 4. The results obtained for step 4 of this lab are shown in the table below.
 
