@@ -78,6 +78,7 @@ Part 1: LED Driving Circuits
 
 Part 2: Motor Driving Circuit
 * Build the circuit shown in Figure 6 and practice using the potentiometer to change the speed of the attached motor. Using this component, measure the voltages at T2, T3, T5, and T6 at a slow level, fast level, and two midpoint levels. Also, measure the voltage across components R1, M1, and R2 in addition to the current through M1 and R2 at the four different points. Record all the results in Table 5 then calculate the gain using IC/IB. NOTE: If you attach a multimeter to T2 and the voltage is not changing, the speed is not changing. 
+![](https://media-hosting.imagekit.io//b970a50633704ff7/IMG_5617.jpg?Expires=1834453390&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=A0aGAD2AKKre0kO2slTGtfu0YXoieUGiqRc7Nh-kUz5GIy2twXyPmwNqHy3eQ-aeht62LESlgYa-Y-TprqrVmGBxs-mCOxbBq126nZLvBrO0bFjhE6El0TGHTiJdIodCFWDsNgx1zIODAX0FlEtbLDS4XCIQoNc6OYhOQOcVCxnH6cSH4e5dm0R-p9hnrOn9rWMKek7puVtQ~oYpLzvWlJlacAeB4cOAquPYE1Fo~pFkknxyb45uXP0U6Quxb0PyJFMim9GXjgKuxMBwFMPZdgO2AI6ASJWD4ejIXeAkHXOIxMhbpxy1lzipfI0nSvxcVQhfN6HBBq87N1Pj~Fz~~Q__)
 
 # Test Results 
 
