@@ -4,20 +4,21 @@ By: Kynady Thomas and Natalie Cupples
 
 February 17, 2025
 
-# Summary DONE
+# Summary
+
 The goal of this lab is to learn about/how to use diodes and transistors. To do this, we practiced controlling the current that ran through LEDs and motors using a bipolar junction transistor (BJT) and a switch. We also worked with instruments and equipments such as multimeters, power supplies, resistors, and potentiometers to create detailed circuits. At the end of this lab, we successfully operated different electronics and recorded data for various components.
 
-# Materials DONE
-* A Digital Multimeter
-* A DC Power Supply
+# Materials
+
 * An LED 
 * A Sliding Switch
-* An electric motor 
+* An Electric Motor 
 * A NTE 125 diode
 * A 1 kΩ trimmer potentiometer
 * A TIP31C transistor
 
-# Assembly Procedures DONE
+# Assembly Procedures
+
 **Part 1-LED Driving Circuits**
 1. Measure the values of the resistors being used in your circuits. Record in a table (Table 1).
 2. Build the circuit shown in Figure 3. Measure the voltages at each test point. Record the results in a table (Table 2). Use the measured voltages and resistances to calculate the currents through R1 using Ohm's Law. 
@@ -53,30 +54,33 @@ The goal of this lab is to learn about/how to use diodes and transistors. To do 
 Part 2-Motor Driving Circuit
 5. Build the circuit shown in Figure 6 and measure the voltages at each test point. Record results in Table 5. Use the measured voltages to calculate the currents through various components.
 
+![](https://media-hosting.imagekit.io//0a1df1588a2c427a/fig5.jpg?Expires=1834452713&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=2YWNmYNaFDc4RjgajxeJOkaKW4yFh8wZ1F0jIDQPlrYX5qlvEsjCVgWdJAtWui3Z4MJbGKhGiTyY4TgGsP1K9leKawkBLdQ3Ty0S~ZTupbg60fnWoy-d-W81~zvuFgaNTY6SVcCfolAhpXEHB13DJZnGq~MkbU5pIqkcZASmVoTo9L~5UDZUJrSITIRhU1LBH9BU~i5gtQIQTbQ12yA88v5yWQ-emFN9g4PZQaMxvyFhwPeb7Ma~RMXmvcig3Vc1YPvgxSMKqe0uzhqZs0z~Xh0la4~8CWf0dXgyl5dVbCEPfqJJzkx-7TE2u7wxKxEAm7Sg68UhTSfdHeGbAE1VEA__)
+
    a. Take the **_Slow Motor_** measurements at the lowest voltage level (T6) from the 1k potentiometer (R3), which is the voltage at which the motor is just barely starting to move. Take the **_Fast Motor_** measurements at the lowest voltage, which is the lowest voltage level at which the motor appears to be at full speed.
 
    b. Connect a multimeter to T2. If the voltage at T2 is not changing, the speed is not changing because the motor's speed is related to the current. This will help you identify the minimum and maximum speed points.
 
    c. Use the potentiometer to change the voltage at T6. Choose two different values between the **_Slow Motor_** and **_Fast Motor_** levels. 
 
-# Test Equipment DONE
+# Test Equipment 
+
 1. Digital Multimeter
 2. DC Power Supply
 
-
-# Test Procedures DONE
+# Test Procedures
 
 Part 1: LED Driving Circuits
 * Test all resistors to verify that they are in the expected range of values. Record the results in Table 1. 
 * Build the circuit shown in Figure 3 and measure the voltages at T1, T2, and T3 with the switch on and off. Also, measure the voltage across components R1, LED1, and S1 in addition to the current through LED1. Record all the results in Table 2. NOTE: Measure the voltages with respect to ground (T4) and remember that T1 should be close or equal to 5V (may be slightly different due to small voltage drops).
 * Build the circuit shown in Figure 4 and measure the voltages at T2, T3, T5, and T6 with the switch on and off. Also, measure the voltage across components R1, LED1, R2, and S1 in addition to the current through LED1 and R2. Record all the results in Table 3. NOTE: Measure the voltages with respect to ground (T4).
 * Build the circuit shown in Figure 5 and practice using the potentiometer to change the brightness of the LED. Using this component, measure the voltages at T2, T3, T5, and T6 at a dim level, bright level, and two midpoint levels. Also, measure the voltage across components R1, LED1, and R2 in addition to the current through LED1 and R2 at the four different points. Record all the results in Table 4 then calculate the gain using IC/IB. NOTE: If you attach a multimeter to T2 and the voltage is not changing, the brightness is not changing. 
+![](https://media-hosting.imagekit.io//d3e5a10da3bc48e0/IMG_5616.jpg?Expires=1834453321&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=Jd28Q9qIpB3PHKIjV1ql5BlcLkMv0Q5rf7xhsxmlUyLP7xm-QoyPkXiOkFAhjpWLtay5JV192haTOwlWhFn99lkfU7PvsW1-Agxd3srpHjY5JtGIAFlh00qxXL353T9n8gHzfJNfcgneKkA0oRDoWnx-vp259i4eyud61P-KXmUdxpcEu0vGd5Ack2FCHNdikj07LKxoUchJpwXu0bk~atyACW58KjO1UFiWSYdB57TLQ9TDXDZcEyiPtiSD4Sjf6ikRrPNFyLBghwLa1xayuS8PFAGWawHXdKOlzisXO8wsv4igPMS7vl5fIDy94vjw1wqmNHhdyNmKgUURd1gXLQ__)
 
 Part 2: Motor Driving Circuit
 * Build the circuit shown in Figure 6 and practice using the potentiometer to change the speed of the attached motor. Using this component, measure the voltages at T2, T3, T5, and T6 at a slow level, fast level, and two midpoint levels. Also, measure the voltage across components R1, M1, and R2 in addition to the current through M1 and R2 at the four different points. Record all the results in Table 5 then calculate the gain using IC/IB. NOTE: If you attach a multimeter to T2 and the voltage is not changing, the speed is not changing. 
 
+# Test Results 
 
-# Test Results DONE
 The results obtained for step 1 of this lab are shown in the table below.
 
 **Table 1-Resistor Values Table**
