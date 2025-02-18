@@ -17,18 +17,33 @@ The goal of this lab is to learn about/how to use diodes and transistors. To do 
 * A 1 kΩ trimmer potentiometer
 * A TIP31C transistor
 
-# Assembly Procedures
+# Assembly Procedures DONE
 **Part 1-LED Driving Circuits**
 1. Measure the values of the resistors being used in your circuits. Record in a table (Table 1).
-2. Build the circuit shown in Figure 3. Measure the voltages at each test point. Record the results in a table (Table 2). Use the measured voltages and resistances to calculate the currents through R1 using Ohm's Law.  
+2. Build the circuit shown in Figure 3. Measure the voltages at each test point. Record the results in a table (Table 2). Use the measured voltages and resistances to calculate the currents through R1 using Ohm's Law. 
+
+![image](https://github.com/user-attachments/assets/bf590254-61f2-424a-8f7a-f81481fbcf5e)
    a. Do not use the voltage drop across the LED in Ohm's Law. Use the measured voltage and the measured resistance.
    b. Measure the voltages at each point with respect to ground (T4). Attach the black multimeter probe at a point closest to the switch terminal to ensure that you do not include any small voltage drops.
    c. T1 should be 5V, but will deviate slightly due to small voltage drops. Make sure to measure as close to the resistor terminal as possible and record the value for use in calculations.
 3. Build the circuit shown in Figure 4 and measure the voltages at each test point. Connect point T7 to the 5VDC output and T1 to the main output. Record results in a table (Table 3). Use the voltage values to calculate the currents through the various resistors.
+
+![image](https://github.com/user-attachments/assets/2f0cab33-a952-465e-be3d-63f2d5c8ed61)
    a. Do not use the voltage drop across the LED or the transistor in Ohm's Law. You must use a component with a known resistance to calculate current.
    b. Measure the voltages at each test point with respect to ground (T4).
    c. T1 and T7 should be 5V but will likely deviate slightly due to small voltage drops.
+4. Build the circuit shown in Figure 5 and measure the voltages at each test point. Record the values in Table 4. Use the measured voltage values to calculate the currents through various components.
 
+![image](https://github.com/user-attachments/assets/957b94cc-4eed-4e3c-b55f-d73004acf1ae)
+   a. Take the **_Dim LED_** measurements at the lowest voltage level (T6) from the 1k Potentiometer (R3), where the LED is just barely visible. Take the **_Bright LED_** measurements at the lowest voltage level, where the LED just reached its full brightness.
+   b. Connect a multimeter to AT2. Determine whether the voltage at T2 is changing. If the voltage is not changing, the brightness is not changing. (Use this to identify the minimum and maximum brightness points).
+   c. Use the potentiometer to change the voltage at T6. Choose two values between the voltages recorded for the **_Bright LED_** and _**Dim LED**_ levels to record the measurements in Table 4. 
+
+Part 2-Motor Driving Circuit
+5. Build the circuit shown in Figure 6 and measure the voltages at each test point. Record results in Table 5. Use the measured voltages to calculate the currents through various components.
+   a. Take the **_Slow Motor_** measurements at the lowest voltage level (T6) from the 1k potentiometer (R3), which is the voltage at which the motor is just barely starting to move. Take the **_Fast Motor_** measurements at the lowest voltage, which is the lowest voltage level at which the motor appears to be at full speed.
+   b. Connect a multimeter to T2. If the voltage at T2 is not changing, the speed is not changing because the motor's speed is related to the current. This will help you identify the minimum and maximum speed points.
+   c. Use the potentiometer to change the voltage at T6. Choose two different values between the **_Slow Motor_** and **_Fast Motor_** levels. 
 
 # Test Equipment
 1. Digital Multimeter
