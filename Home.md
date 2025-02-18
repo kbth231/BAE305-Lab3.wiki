@@ -59,11 +59,10 @@ Part 2-Motor Driving Circuit
 
    c. Use the potentiometer to change the voltage at T6. Choose two different values between the **_Slow Motor_** and **_Fast Motor_** levels. 
 
-# Test Equipment
+# Test Equipment DONE
 1. Digital Multimeter
-2. Oscilloscope
-3. Function Generator
-4. DC Power Supply
+2. DC Power Supply
+
 
 # Test Procedures
 * Determine the color code, expected resistance and tolerance, and maximum and minimum values. In addition, measure the resistance of the resistor using the DMM. Summarize the results in a table. 
