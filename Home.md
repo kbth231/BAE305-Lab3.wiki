@@ -4,11 +4,11 @@ By: Kynady Thomas and Natalie Cupples
 
 February 17, 2025
 
-# Summary
-The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. At the end of this lab, we successfully operated different electronics and recorded data for various components.
+# Summary DONE
+The goal of this lab is to learn about/how to use diodes and transistors. To do this, we practiced controlling the current that ran through LEDs and motors using a bipolar junction transistor (BJT) and a switch. We also worked with instruments and equipments such as multimeters, power supplies, resistors, and potentiometers to create detailed circuits. At the end of this lab, we successfully operated different electronics and recorded data for various components.
 
 # Materials DONE
-*  A Digital Multimeter
+* A Digital Multimeter
 * A DC Power Supply
 * An LED 
 * A Sliding Switch
