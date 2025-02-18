@@ -160,8 +160,10 @@ The results obtained for step 1 of this lab are shown in the table below.
 |R2 (IB)|0.32|1.84|3.2|4.35|
 |Gain (IC/IB)|199.69|41.52|24.75|19.22|
 
-# Discussion DONE
+# Discussion
+
 The current through the LED in circuits 1 and 2  are very similar. In circuit 1, we measured the current through the LED to be 11.27mA. In circuit 2, we measured the current through the LED to be 11.27mA. We measured VCE to be 0.12V, which is ten times smaller than the maximum voltage drop of 1.2V at saturation. This measured voltage drop indicated that we are not operating this transistor in the saturated region. In addition, we found the voltage drop across the transistor in the fast motor setting to be 0.274V. This value is slightly higher than the voltage drop across the transistor in the circuit that drove the LED. We found that voltage drop to be 0.19V. In the fast setting, we found the current through the motor to be 83.6mA. This measured current is much larger than the current through the LED, which was measured to be 10.4mA. If the switch was only barely able to meet the current requirements of the LED, the switch would require the transistor switch. The transistor acts as an amplified switch, which allows the lower-current signal to control the higher current motor.
 
-# Conclusion DONE
+# Conclusion
+
 In conclusion, we found the currents through the LED in circuits 1 and two to be very similar. In addition, we measured the VCE to be 0.12V, which is ten times lower than the saturation voltage. This indicates that the transistor is not operating in the saturated region. We found the voltage drop across the transistor to be 0.274V in the fast motor setting. This value is slightly higher than the voltage drop across the transistor in the circuit that drove the LED to be 0.19V. In addition, we found the current through the motor 83.6mA, which is much larger than the current through the LED. We found the current through the LED to be 10.4mA. All other measured values and calculations can be found in the Test Results section. 
